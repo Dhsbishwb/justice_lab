@@ -1,0 +1,575 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.560622,
+          25.122188
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "species": "dog",
+        "status": "resolved",
+        "incident_type": "injury",
+        "timeframe": "2025-03-16T18:07:01",
+        "consent_photo": false,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.517238,
+          25.042741
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "species": "dog",
+        "status": "verified",
+        "incident_type": "sighting",
+        "timeframe": "2025-09-28T19:06:13",
+        "consent_photo": false,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.566053,
+          25.152357
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "species": "dog",
+        "status": "pending",
+        "incident_type": "sighting",
+        "timeframe": "2025-07-07T13:45:11",
+        "consent_photo": true,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.528978,
+          25.046421
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "species": "bird",
+        "status": "resolved",
+        "incident_type": "rescue",
+        "timeframe": "2025-02-22T09:43:26",
+        "consent_photo": false,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.579475,
+          25.107007
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "species": "bird",
+        "status": "pending",
+        "incident_type": "sighting",
+        "timeframe": "2025-02-28T09:40:53",
+        "consent_photo": true,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.558231,
+          25.07688
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "species": "bird",
+        "status": "resolved",
+        "incident_type": "sighting",
+        "timeframe": "2025-03-28T05:36:26",
+        "consent_photo": false,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.575958,
+          25.111155
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "species": "other",
+        "status": "resolved",
+        "incident_type": "injury",
+        "timeframe": "2025-09-25T18:37:51",
+        "consent_photo": false,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.546296,
+          25.167778
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "species": "bird",
+        "status": "pending",
+        "incident_type": "rescue",
+        "timeframe": "2025-01-10T03:46:49",
+        "consent_photo": false,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.578397,
+          25.094646
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "species": "cat",
+        "status": "pending",
+        "incident_type": "sighting",
+        "timeframe": "2025-07-07T21:44:23",
+        "consent_photo": true,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.51567,
+          25.082676
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "species": "bird",
+        "status": "pending",
+        "incident_type": "sighting",
+        "timeframe": "2025-08-01T10:55:51",
+        "consent_photo": false,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.585758,
+          25.011807
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "species": "dog",
+        "status": "verified",
+        "incident_type": "rescue",
+        "timeframe": "2025-05-29T10:16:12",
+        "consent_photo": false,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.557977,
+          25.165643
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "species": "cat",
+        "status": "resolved",
+        "incident_type": "rescue",
+        "timeframe": "2025-05-01T07:50:22",
+        "consent_photo": false,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.500718,
+          25.122457
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "species": "dog",
+        "status": "pending",
+        "incident_type": "rescue",
+        "timeframe": "2025-05-04T01:01:03",
+        "consent_photo": true,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.525454,
+          25.144137
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "species": "bird",
+        "status": "verified",
+        "incident_type": "rescue",
+        "timeframe": "2025-04-05T19:17:48",
+        "consent_photo": true,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.585895,
+          25.107785
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "species": "cat",
+        "status": "verified",
+        "incident_type": "rescue",
+        "timeframe": "2025-02-19T13:50:24",
+        "consent_photo": true,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50612,
+          25.041149
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "species": "other",
+        "status": "pending",
+        "incident_type": "injury",
+        "timeframe": "2025-09-27T05:29:27",
+        "consent_photo": false,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.515166,
+          25.06055
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "species": "bird",
+        "status": "resolved",
+        "incident_type": "sighting",
+        "timeframe": "2025-09-03T19:05:30",
+        "consent_photo": false,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.51784,
+          25.185678
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "species": "bird",
+        "status": "verified",
+        "incident_type": "injury",
+        "timeframe": "2025-04-05T02:46:33",
+        "consent_photo": true,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.507581,
+          25.089624
+        ]
+      },
+      "properties": {
+        "id": 19,
+        "species": "bird",
+        "status": "resolved",
+        "incident_type": "sighting",
+        "timeframe": "2025-07-18T00:12:56",
+        "consent_photo": false,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.523679,
+          25.076096
+        ]
+      },
+      "properties": {
+        "id": 20,
+        "species": "other",
+        "status": "pending",
+        "incident_type": "injury",
+        "timeframe": "2025-05-04T19:41:53",
+        "consent_photo": false,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.584159,
+          25.065776
+        ]
+      },
+      "properties": {
+        "id": 21,
+        "species": "other",
+        "status": "pending",
+        "incident_type": "injury",
+        "timeframe": "2025-04-08T22:50:17",
+        "consent_photo": false,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.512831,
+          25.089575
+        ]
+      },
+      "properties": {
+        "id": 22,
+        "species": "cat",
+        "status": "verified",
+        "incident_type": "sighting",
+        "timeframe": "2025-08-16T14:20:44",
+        "consent_photo": false,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.519661,
+          25.179488
+        ]
+      },
+      "properties": {
+        "id": 23,
+        "species": "bird",
+        "status": "resolved",
+        "incident_type": "injury",
+        "timeframe": "2025-09-08T08:20:32",
+        "consent_photo": true,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.535927,
+          25.114407
+        ]
+      },
+      "properties": {
+        "id": 24,
+        "species": "other",
+        "status": "verified",
+        "incident_type": "rescue",
+        "timeframe": "2025-07-14T07:59:44",
+        "consent_photo": false,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.566082,
+          25.165652
+        ]
+      },
+      "properties": {
+        "id": 25,
+        "species": "cat",
+        "status": "pending",
+        "incident_type": "rescue",
+        "timeframe": "2025-01-10T15:46:59",
+        "consent_photo": false,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.501868,
+          25.029704
+        ]
+      },
+      "properties": {
+        "id": 26,
+        "species": "dog",
+        "status": "resolved",
+        "incident_type": "sighting",
+        "timeframe": "2025-09-12T20:31:22",
+        "consent_photo": false,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.503481,
+          25.112001
+        ]
+      },
+      "properties": {
+        "id": 27,
+        "species": "bird",
+        "status": "verified",
+        "incident_type": "rescue",
+        "timeframe": "2025-08-02T22:36:47",
+        "consent_photo": true,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.524124,
+          25.108153
+        ]
+      },
+      "properties": {
+        "id": 28,
+        "species": "other",
+        "status": "verified",
+        "incident_type": "injury",
+        "timeframe": "2025-07-21T15:23:40",
+        "consent_photo": false,
+        "photo_url": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.586795,
+          25.083015
+        ]
+      },
+      "properties": {
+        "id": 29,
+        "species": "dog",
+        "status": "pending",
+        "incident_type": "sighting",
+        "timeframe": "2025-07-01T22:22:30",
+        "consent_photo": true,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.524575,
+          25.140177
+        ]
+      },
+      "properties": {
+        "id": 30,
+        "species": "cat",
+        "status": "pending",
+        "incident_type": "injury",
+        "timeframe": "2025-01-07T17:28:08",
+        "consent_photo": true,
+        "photo_url": "https://placekitten.com/300/200"
+      }
+    }
+  ]
+}

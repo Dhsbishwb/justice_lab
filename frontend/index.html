@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Justice Lab — Incidents Map</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- MarkerCluster CSS (optional clustering) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+
+  <!-- noUiSlider CSS for timeline slider (optional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.css" />
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Justice Lab — Penang Incident Map</h1>
+    <p class="tagline">Visualising pet neglect & abuse to teach, inform, and mobilise students.</p>
+  </header>
+
+  <main>
+    <section id="controls">
+      <div class="filter-row">
+        <label>Incident
+          <select id="incidentTypeFilter">
+            <option value="">All</option>
+            <option value="neglect">Neglect</option>
+            <option value="abandonment">Abandonment</option>
+            <option value="injury">Injury</option>
+            <option value="cruelty">Cruelty</option>
+            <option value="other">Other</option>
+          </select>
+        </label>
+
+        <label>Status
+          <select id="statusFilter">
+            <option value="">All</option>
+            <option value="reported">Reported</option>
+            <option value="verified">Verified</option>
+            <option value="rescued">Rescued</option>
+            <option value="resolved">Resolved</option>
+          </select>
+        </label>
+
+        <label>Species
+          <select id="speciesFilter">
+            <option value="">All</option>
+            <option value="dog">Dog</option>
+            <option value="cat">Cat</option>
+            <option value="other">Other</option>
+          </select>
+        </label>
+
+        <label>Timeframe
+          <select id="timeframeFilter">
+            <option value="">All</option>
+            <option value="7">Last 7 days</option>
+            <option value="30">Last 30 days</option>
+            <option value="90">Last 90 days</option>
+          </select>
+        </label>
+
+        <button id="applyFilters">Apply</button>
+        <button id="resetFilters">Reset</button>
+      </div>
+
+      <!-- Timeline slider (optional) -->
+      <div id="timeline" aria-hidden="true"></div>
+    </section>
+
+    <section id="map-wrap">
+      <div id="map"></div>
+    </section>
+
+    <section id="dashboard">
+      <div id="counters">
+        <div class="counter">Total cases: <span id="totalCases">0</span></div>
+        <div class="counter">Verified: <span id="verifiedCases">0</span></div>
+        <div class="counter">With photos: <span id="photoCases">0</span></div>
+      </div>
+
+      <div id="charts">
+        <canvas id="casesChart" width="600" height="240" aria-label="Cases over time chart"></canvas>
+      </div>
+    </section>
+
+    <section id="list" aria-labelledby="list-header">
+      <h2 id="list-header">Incidents (no coordinates shown for privacy)</h2>
+      <ul id="incidentList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <small>Justice Lab — student project. Photos shown only with consent.</small>
+  </footer>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- MarkerCluster plugin -->
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster-src.js"></script>
+
+  <!-- Heat plugin (optional) -->
+  <script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- noUiSlider -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.js"></script>
+
+  <!-- Your JS -->
+  <script src="main.js"></script>
+</body>
+</html>
